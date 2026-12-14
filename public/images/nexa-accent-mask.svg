@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1100" fill="none">
+  <!-- Areas tinted by the active Nexa theme colour via mix-blend-mode: color -->
+  <!-- Inner T-shirt -->
+  <path d="M510 532C532 612 564 654 600 654C636 654 668 612 690 532H510Z" fill="#FFFFFF" />
+  <!-- Hoodie Drawstrings & Tips -->
+  <path d="M538 642C536 704 532 764 534 818" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" />
+  <path d="M662 642C664 704 668 764 666 818" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" />
+  <rect x="527" y="810" width="14" height="28" rx="5" fill="#FFFFFF" />
+  <rect x="659" y="810" width="14" height="28" rx="5" fill="#FFFFFF" />
+  <!-- Chest Badge -->
+  <rect x="708" y="716" width="84" height="30" rx="8" fill="#FFFFFF" />
+  <!-- Glasses Frame -->
+  <rect x="490" y="240" width="94" height="66" rx="18" stroke="#FFFFFF" stroke-width="8" fill="none" />
+  <rect x="616" y="240" width="94" height="66" rx="18" stroke="#FFFFFF" stroke-width="8" fill="none" />
+  <path d="M582 268C592 262 608 262 618 268" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" />
+  <path d="M454 266L492 268" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" />
+  <path d="M708 268L746 266" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" />
+</svg>

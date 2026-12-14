@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1100" fill="none">
+  <defs>
+    <linearGradient id="skin" x1="600" y1="150" x2="600" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EE9C70" />
+      <stop offset="100%" stop-color="#D87B4E" />
+    </linearGradient>
+    <linearGradient id="skinShadow" x1="600" y1="420" x2="600" y2="570" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#BA5F38" />
+      <stop offset="100%" stop-color="#9A4827" />
+    </linearGradient>
+    <linearGradient id="hair" x1="600" y1="60" x2="600" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E2028" />
+      <stop offset="100%" stop-color="#111217" />
+    </linearGradient>
+    <linearGradient id="hoodie" x1="600" y1="490" x2="600" y2="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#272B36" />
+      <stop offset="100%" stop-color="#151820" />
+    </linearGradient>
+    <linearGradient id="hoodieInner" x1="600" y1="495" x2="600" y2="700" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A1D26" />
+      <stop offset="100%" stop-color="#101218" />
+    </linearGradient>
+    <linearGradient id="shirt" x1="600" y1="530" x2="600" y2="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7E828E" />
+      <stop offset="100%" stop-color="#575B66" />
+    </linearGradient>
+  </defs>
+
+  <!-- Shoulders & Torso (Hoodie + Tee) -->
+  <path d="M268 1100C274 875 304 685 370 605C418 548 485 524 530 516H670C715 524 782 548 830 605C896 685 926 875 932 1100H268Z" fill="url(#hoodie)" />
+  <!-- Sleeve folds -->
+  <path d="M358 635C322 735 302 890 296 1100" stroke="#12141B" stroke-width="10" stroke-linecap="round" opacity="0.55" />
+  <path d="M842 635C878 735 898 890 904 1100" stroke="#12141B" stroke-width="10" stroke-linecap="round" opacity="0.55" />
+
+  <!-- Inner T-shirt (recoloured via accentMask) -->
+  <path d="M510 532C532 612 564 654 600 654C636 654 668 612 690 532H510Z" fill="url(#shirt)" />
+  <path d="M522 540C544 606 572 642 600 642C628 642 656 606 678 540" stroke="#454952" stroke-width="6" fill="none" />
+
+  <!-- Hoodie Collar & Hood Fold -->
+  <path d="M460 512C430 530 412 574 434 612C462 660 532 686 600 686C668 686 738 660 766 612C788 574 770 530 740 512L692 528C670 604 638 648 600 648C562 648 530 604 508 528L460 512Z" fill="url(#hoodieInner)" stroke="#383D4C" stroke-width="4" />
+
+  <!-- Hoodie Drawstrings (neutral grey so accentMask tints them cleanly) -->
+  <path d="M538 642C536 704 532 764 534 818" stroke="#9AA0AE" stroke-width="10" stroke-linecap="round" />
+  <path d="M662 642C664 704 668 764 666 818" stroke="#9AA0AE" stroke-width="10" stroke-linecap="round" />
+  <rect x="527" y="810" width="14" height="28" rx="5" fill="#B5BAC6" />
+  <rect x="659" y="810" width="14" height="28" rx="5" fill="#B5BAC6" />
+
+  <!-- Subtle Laptop / Tech Badge on Chest -->
+  <rect x="708" y="716" width="84" height="30" rx="8" fill="#8C919E" />
+  <rect x="720" y="727" width="38" height="8" rx="4" fill="#1A1D26" opacity="0.7" />
+  <circle cx="774" cy="731" r="5" fill="#D5DAE3" />
+
+  <!-- Neck -->
+  <path d="M536 418H664V545C664 585 636 618 600 618C564 618 536 585 536 545V418Z" fill="url(#skinShadow)" />
+  <path d="M536 425C556 462 580 478 600 478C620 478 644 462 664 425V418H536V425Z" fill="#8D3F20" opacity="0.55" />
+
+  <!-- Ears -->
+  <ellipse cx="448" cy="296" rx="26" ry="44" fill="#D77B4F" />
+  <path d="M446 276C436 284 436 310 448 318" stroke="#A6522C" stroke-width="5" stroke-linecap="round" />
+  <ellipse cx="752" cy="296" rx="26" ry="44" fill="#D77B4F" />
+  <path d="M754 276C764 284 764 310 752 318" stroke="#A6522C" stroke-width="5" stroke-linecap="round" />
+
+  <!-- Face / Head -->
+  <path d="M454 242C454 148 518 102 600 102C682 102 746 148 746 242V304C746 392 680 460 600 460C520 460 454 392 454 304V242Z" fill="url(#skin)" />
+
+  <!-- Subtle Cheek & Jaw Shading -->
+  <path d="M474 344C494 402 544 438 600 438C656 438 706 402 726 344" stroke="#C76A40" stroke-width="5" stroke-linecap="round" opacity="0.35" />
+
+  <!-- Hair (Modern Clean Side-Swept) -->
+  <path d="M446 254C440 176 474 102 544 78C594 60 662 66 710 106C752 140 762 198 754 256C744 218 728 190 704 176C672 158 632 158 592 170C556 180 518 176 488 192C466 204 454 226 446 254Z" fill="url(#hair)" />
+  <path d="M510 112C564 94 636 96 688 128" stroke="#343846" stroke-width="6" stroke-linecap="round" opacity="0.55" />
+
+  <!-- Eyebrows -->
+  <path d="M496 234C514 222 548 220 568 230" stroke="#1C1D24" stroke-width="11" stroke-linecap="round" />
+  <path d="M632 230C652 220 686 222 704 234" stroke="#1C1D24" stroke-width="11" stroke-linecap="round" />
+
+  <!-- Eye Whites (Sclera only - pupils are drawn live by Nexa Eye component) -->
+  <path d="M512 272C524 252 550 250 562 272C550 288 524 288 512 272Z" fill="#FFFDF9" />
+  <path d="M638 272C650 250 676 252 688 272C676 288 650 288 638 272Z" fill="#FFFDF9" />
+
+  <!-- Upper Lash Line -->
+  <path d="M509 271C523 250 551 249 565 270" stroke="#24130D" stroke-width="4.5" stroke-linecap="round" />
+  <path d="M635 270C649 249 677 250 691 271" stroke="#24130D" stroke-width="4.5" stroke-linecap="round" />
+
+  <!-- Nose -->
+  <path d="M600 264V330C600 340 590 346 582 344" stroke="#B65B35" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M590 346C596 350 608 350 614 345" stroke="#B65B35" stroke-width="4.5" stroke-linecap="round" opacity="0.65" />
+
+  <!-- Confident Friendly Smile -->
+  <path d="M564 382C584 398 618 398 638 380" stroke="#8C3A1E" stroke-width="6" stroke-linecap="round" />
+  <path d="M584 405C594 409 606 409 616 405" stroke="#BA5F38" stroke-width="4" stroke-linecap="round" opacity="0.45" />
+
+  <!-- Modern Thin Glasses Frame -->
+  <rect x="492" y="242" width="90" height="62" rx="18" stroke="#8E94A3" stroke-width="5.5" fill="none" />
+  <rect x="618" y="242" width="90" height="62" rx="18" stroke="#8E94A3" stroke-width="5.5" fill="none" />
+  <path d="M582 268C592 262 608 262 618 268" stroke="#8E94A3" stroke-width="5.5" stroke-linecap="round" />
+  <path d="M456 266L492 268" stroke="#8E94A3" stroke-width="5" stroke-linecap="round" />
+  <path d="M708 268L744 266" stroke="#8E94A3" stroke-width="5" stroke-linecap="round" />
+</svg>
